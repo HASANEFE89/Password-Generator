@@ -1,0 +1,8 @@
+Bu proje herhangi bir ek kütüphane gerektirmemektedir. Ancak, projenin çalışması için Python 3.6 veya daha yeni bir sürümünün yüklü olması gerekmektedir.
+
+
+Aşağıdaki built-in kütüohaneler kullanılıyor:
+
+1) -random 
+
+2) -string
